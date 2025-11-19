@@ -1,0 +1,7 @@
+{
+  "cards": [
+    { "id": 1, "title": "Setup project", "description": "Init repo and config", "status": "todo" },
+    { "id": 2, "title": "Create UI", "description": "Make card component", "status": "inprogress" },
+    { "id": 3, "title": "Cypress tests", "description": "Add component & e2e tests", "status": "done" }
+  ]
+}

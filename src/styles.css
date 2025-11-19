@@ -1,1 +1,23 @@
-/* You can add global styles to this file, and also import other style files */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* custom overrides */
+:root {
+  --focus-ring: 3px;
+}
+
+.card-custom {
+  border: 1px solid rgba(99,102,241,0.08);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.card-custom:focus-within {
+  transform: translateY(-4px);
+}
+
+/* reduce motion preference respect */
+@media (prefers-reduced-motion: reduce) {
+  .card-custom {
+    transition: none;
+  }
+}
